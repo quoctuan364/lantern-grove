@@ -11,7 +11,7 @@ val testSrc = tasks.register<Sync>("stageTests") {
 }
 android {
     namespace = "dev.lanterngrove.play"
-    compileSdk = 37
+    compileSdk { version = release(36) { minorApiLevel = 1 } }
     defaultConfig {
         applicationId = "dev.lanterngrove.play"
         minSdk = 28
