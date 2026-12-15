@@ -21,9 +21,10 @@ android {
         ndk { abiFilters += "arm64-v8a" }
     }
     sourceSets["main"].manifest.srcFile("AndroidManifest.xml")
-    sourceSets["main"].kotlin.srcDir(mainSrc)
-    sourceSets["test"].kotlin.srcDir(testSrc)
+    sourceSets["main"].kotlin.srcDir("build/sources/game")
+    sourceSets["test"].kotlin.srcDir("build/sources/tests")
 }
+tasks.named("preBuild") { dependsOn(mainSrc, testSrc) }
 dependencies {
     implementation("androidx.activity:activity-ktx:1.12.4")
     implementation("androidx.core:core-ktx:1.18.0")
@@ -33,3 +34,4 @@ dependencies {
     implementation("com.presagetech:smartspectra:3.5.0")
     testImplementation("junit:junit:4.13.2")
 }
+

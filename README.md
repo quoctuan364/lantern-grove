@@ -4,7 +4,7 @@ A five-light game for a front camera. Relax to arm a lantern, smile to light it,
 
 ## Build and play
 
-1. Use Android Studio with JDK 17, Android SDK Platform 37, Gradle 9.3.1 and an arm64 Android 9+ phone with a front camera and internet. Open the repository root. Run `gradle testDebugUnitTest assembleDebug` or use the Android CI workflow and download LanternGrove-debug from the run summary. The APK is under build/outputs/apk/debug. The build stages the four Kotlin files from the project root.
+1. Use Android Studio with JDK 17, Android SDK Platform 36.1, Gradle 9.3.1 and an arm64 Android 9+ phone with a front camera and internet. Open the repository root. Run `gradle testDebugUnitTest assembleDebug` or use the Android CI workflow and download LanternGrove-debug from the run summary. The APK is under build/outputs/apk/debug. The build stages the four Kotlin files from the project root.
 2. Get your own developer key at [Presage](https://physiology.presagetech.com/). Enter it on the phone each time. Never include it in source, issue reports or demo footage. No shared credentials.
 3. Face a steady light, read the consent text, opt in and select Start with camera. Grant the Android camera prompt. Wait for LIVE. Hold a relaxed expression for 360 ms, then smile for 620 ms. Repeat five times. Other signals interrupt the hold. A gap over 1.4 seconds disarms the gate.
 4. Stop ends the session. The app also requests a stop on pause, on victory or after two minutes of active gameplay. If the SDK reports a stop failure close the app. Android settings can revoke camera permission.
